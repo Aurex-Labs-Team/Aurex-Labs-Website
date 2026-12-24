@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact — AUREX LABS</title>
+  <meta name="description" content="Contact AUREX LABS via our official email aurexlabs77@gmail.com or Instagram @aurex.labs_official.">
+  <meta name="theme-color" content="#173D2B">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo.svg">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="./style.css">
+  <noscript>
+    <style>
+      #welcome-overlay { display: none !important; }
+      body.welcome-active { overflow: auto !important; height: auto !important; }
+      body.welcome-active .site-header,
+      body.welcome-active .hero-stagger { opacity: 1 !important; transform: none !important; }
+      .progress-fill[data-progress="35"] { width: 35% !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="festive-stage" aria-hidden="true">
+    <div class="garland-layer">
+      <img src="./assets/images/light-garland.svg" alt="" loading="eager">
+    </div>
+
+    <div class="star-cluster star-cluster-left">
+      <img src="./assets/images/stars.svg" alt="" loading="eager">
+    </div>
+    <div class="star-cluster star-cluster-right">
+      <img src="./assets/images/stars.svg" alt="" loading="eager">
+    </div>
+
+    <div class="santa-track">
+      <img id="santa-sleigh" class="santa-sleigh" src="./assets/images/santa-sleigh.svg" alt="" width="240" height="77" loading="lazy">
+    </div>
+
+    <div class="deco-tree deco-tree-left">
+      <img src="./assets/images/christmas-tree.svg" alt="" width="380" height="620" loading="eager">
+    </div>
+    <div class="deco-tree deco-tree-right">
+      <img src="./assets/images/christmas-tree.svg" alt="" width="380" height="620" loading="eager">
+    </div>
+
+    <div class="deco-elf deco-elf-left">
+      <img src="./assets/images/elf.svg" alt="" width="150" height="200" loading="lazy">
+    </div>
+    <div class="deco-elf deco-elf-right">
+      <img src="./assets/images/elf.svg" alt="" width="150" height="200" loading="lazy">
+    </div>
+
+    <div class="gift-cluster gift-cluster-left">
+      <img class="deco-gift gift-main" src="./assets/images/gift-box.svg" alt="" width="180" height="180" loading="lazy">
+      <img class="deco-gift gift-sub" src="./assets/images/gift-box-cream.svg" alt="" width="130" height="130" loading="lazy">
+    </div>
+    <div class="gift-cluster gift-cluster-right">
+      <img class="deco-gift gift-sub" src="./assets/images/gift-box-green.svg" alt="" width="140" height="150" loading="lazy">
+      <img class="deco-gift gift-main" src="./assets/images/gift-box.svg" alt="" width="180" height="180" loading="lazy">
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="nav-brand" href="./index.html" aria-label="AUREX LABS Home">
+        <img src="./assets/icons/logo.svg" alt="" width="34" height="34" aria-hidden="true">
+        <span class="nav-brand-word">
+          <span>AUREX LABS</span>
+          <span class="nav-brand-beta">Beta v0.1.0</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./news.html">News</a></li>
+          <li><a href="./contact.html" aria-current="page">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul aria-label="Mobile navigation">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./projects.html">Projects</a></li>
+        <li><a href="./news.html">News</a></li>
+        <li><a href="./contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>Contact</span>
+      </div>
+      <h1 id="contact-heading" class="page-title">Get in touch with us.</h1>
+      <p class="lead">
+        Reach AUREX LABS directly through our official email address or Instagram channel.
+      </p>
+    </section>
+
+    <div class="contact-grid">
+      <article class="glass-card glass-card-hover contact-card reveal" aria-labelledby="email-card-heading">
+        <img class="card-sprig" src="./assets/images/pine-sprig.svg" alt="" aria-hidden="true" loading="lazy">
+        <div class="contact-card-head">
+          <div class="contact-icon-wrap" aria-hidden="true">
+            <img class="icon-cream" src="./assets/icons/email.svg" alt="" width="24" height="24">
+          </div>
+          <p class="contact-label">Official Email</p>
+          <h2 id="email-card-heading" class="contact-value">aurexlabs77@gmail.com</h2>
+          <p class="contact-desc">
+            Open your email app directly or copy the address with one click.
+          </p>
+        </div>
+
+        <div style="width: 100%;">
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:aurexlabs77@gmail.com">
+              <img class="btn-icon-img icon-cream" src="./assets/icons/email.svg" alt="" width="17" height="17" aria-hidden="true">
+              <span>Send Email</span>
+            </a>
+            <button
+              type="button"
+              id="copy-email-btn"
+              class="btn btn-secondary"
+              data-email="aurexlabs77@gmail.com"
+              aria-label="Copy email address aurexlabs77@gmail.com"
+            >
+              <img class="btn-icon-img icon-green icon-copy" src="./assets/icons/copy.svg" alt="" width="17" height="17" aria-hidden="true">
+              <img class="btn-icon-img icon-check" src="./assets/icons/check.svg" alt="" width="17" height="17" aria-hidden="true" style="display: none;">
+              <span data-copy-label>Copy Email</span>
+            </button>
+          </div>
+          <div id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></div>
+        </div>
+      </article>
+
+      <article class="glass-card glass-card-hover contact-card reveal" aria-labelledby="instagram-card-heading">
+        <img class="card-sprig card-sprig-bl" src="./assets/images/pine-sprig.svg" alt="" aria-hidden="true" loading="lazy">
+        <div class="contact-card-head">
+          <div class="contact-icon-wrap contact-icon-wrap-ig" aria-hidden="true">
+            <img class="icon-cream" src="./assets/icons/instagram.svg" alt="" width="24" height="24">
+          </div>
+          <p class="contact-label">Official Instagram</p>
+          <h2 id="instagram-card-heading" class="contact-value">@aurex.labs_official</h2>
+          <p class="contact-desc">
+            Follow our official Instagram profile for studio updates and announcements.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a
+            class="btn btn-dark"
+            href="https://www.instagram.com/aurex.labs_official/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="btn-icon-img icon-cream" src="./assets/icons/instagram.svg" alt="" width="17" height="17" aria-hidden="true">
+            <span>Visit Instagram</span>
+            <img class="btn-icon-img icon-gold" src="./assets/icons/external.svg" alt="" width="15" height="15" aria-hidden="true">
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-top">
+        <a class="footer-brand" href="./index.html" aria-label="AUREX LABS Home">
+          <img src="./assets/icons/logo.svg" alt="" width="36" height="36" aria-hidden="true">
+          <span>
+            <span class="footer-brand-name">AUREX LABS</span>
+            <span class="footer-brand-sub">Christmas Website Beta v0.1.0</span>
+          </span>
+        </a>
+
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./news.html">News</a></li>
+          <li><a href="./contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>&copy; 2026 AUREX LABS</span>
+          <span aria-hidden="true">&middot;</span>
+          <span class="footer-version">Christmas Website Beta v0.1.0</span>
+        </div>
+
+        <div class="footer-socials">
+          <a class="footer-social-link" href="mailto:aurexlabs77@gmail.com" aria-label="Email AUREX LABS at aurexlabs77@gmail.com">
+            <img class="icon-cream" src="./assets/icons/email.svg" alt="" width="15" height="15" aria-hidden="true">
+            <span>Email</span>
+          </a>
+          <a class="footer-social-link" href="https://www.instagram.com/aurex.labs_official/" target="_blank" rel="noopener noreferrer" aria-label="AUREX LABS on Instagram">
+            <img class="icon-cream" src="./assets/icons/instagram.svg" alt="" width="15" height="15" aria-hidden="true">
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" fill="none">
+  <defs>
+    <radialGradient id="sGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2DCA5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F2DCA5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="48" cy="46" r="24" fill="url(#sGlow)"/>
+  <circle cx="132" cy="82" r="20" fill="url(#sGlow)"/>
+  <!-- Main 4-point star -->
+  <path d="M48 22L53.5 40.5L72 46L53.5 51.5L48 70L42.5 51.5L24 46L42.5 40.5L48 22Z" fill="#D8B66A"/>
+  <path d="M48 31L51 43L63 46L51 49L48 61L45 49L33 46L45 43L48 31Z" fill="#FFF8EC"/>
+  <!-- Secondary 4-point star -->
+  <path d="M132 62L136.2 77.8L152 82L136.2 86.2L132 102L127.8 86.2L112 82L127.8 77.8L132 62Z" fill="#D8B66A" opacity="0.9"/>
+  <path d="M132 70L134.5 79.5L144 82L134.5 84.5L132 94L129.5 84.5L120 82L129.5 79.5L132 70Z" fill="#FFF8EC"/>
+  <!-- Small sparkle -->
+  <path d="M106 18L108.5 27.5L118 30L108.5 32.5L106 42L103.5 32.5L94 30L103.5 27.5L106 18Z" fill="#F2DCA5"/>
+  <path d="M74 96L76 104L84 106L76 108L74 116L72 108L64 106L72 104L74 96Z" fill="#D8B66A" opacity="0.78"/>
+  <!-- Soft dots -->
+  <circle cx="24" cy="96" r="2.6" fill="#D8B66A" opacity="0.7"/>
+  <circle cx="88" cy="64" r="2" fill="#F2DCA5" opacity="0.8"/>
+  <circle cx="158" cy="36" r="2.8" fill="#D8B66A" opacity="0.65"/>
+  <circle cx="116" cy="122" r="2.2" fill="#F2DCA5" opacity="0.6"/>
+  <circle cx="164" cy="108" r="1.8" fill="#D8B66A" opacity="0.5"/>
+</svg>

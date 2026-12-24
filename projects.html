@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Projects — AUREX LABS</title>
+  <meta name="description" content="Explore the AUREX LABS Cooking Game, currently in development at 35% progress.">
+  <meta name="theme-color" content="#173D2B">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo.svg">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="./style.css">
+  <noscript>
+    <style>
+      #welcome-overlay { display: none !important; }
+      body.welcome-active { overflow: auto !important; height: auto !important; }
+      body.welcome-active .site-header,
+      body.welcome-active .hero-stagger { opacity: 1 !important; transform: none !important; }
+      .progress-fill[data-progress="35"] { width: 35% !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="festive-stage" aria-hidden="true">
+    <div class="garland-layer">
+      <img src="./assets/images/light-garland.svg" alt="" loading="eager">
+    </div>
+
+    <div class="star-cluster star-cluster-left">
+      <img src="./assets/images/stars.svg" alt="" loading="eager">
+    </div>
+    <div class="star-cluster star-cluster-right">
+      <img src="./assets/images/stars.svg" alt="" loading="eager">
+    </div>
+
+    <div class="santa-track">
+      <img id="santa-sleigh" class="santa-sleigh" src="./assets/images/santa-sleigh.svg" alt="" width="240" height="77" loading="lazy">
+    </div>
+
+    <div class="deco-tree deco-tree-left">
+      <img src="./assets/images/christmas-tree.svg" alt="" width="380" height="620" loading="eager">
+    </div>
+    <div class="deco-tree deco-tree-right">
+      <img src="./assets/images/christmas-tree.svg" alt="" width="380" height="620" loading="eager">
+    </div>
+
+    <div class="deco-elf deco-elf-left">
+      <img src="./assets/images/elf.svg" alt="" width="150" height="200" loading="lazy">
+    </div>
+    <div class="deco-elf deco-elf-right">
+      <img src="./assets/images/elf.svg" alt="" width="150" height="200" loading="lazy">
+    </div>
+
+    <div class="gift-cluster gift-cluster-left">
+      <img class="deco-gift gift-main" src="./assets/images/gift-box.svg" alt="" width="180" height="180" loading="lazy">
+      <img class="deco-gift gift-sub" src="./assets/images/gift-box-cream.svg" alt="" width="130" height="130" loading="lazy">
+    </div>
+    <div class="gift-cluster gift-cluster-right">
+      <img class="deco-gift gift-sub" src="./assets/images/gift-box-green.svg" alt="" width="140" height="150" loading="lazy">
+      <img class="deco-gift gift-main" src="./assets/images/gift-box.svg" alt="" width="180" height="180" loading="lazy">
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="nav-brand" href="./index.html" aria-label="AUREX LABS Home">
+        <img src="./assets/icons/logo.svg" alt="" width="34" height="34" aria-hidden="true">
+        <span class="nav-brand-word">
+          <span>AUREX LABS</span>
+          <span class="nav-brand-beta">Beta v0.1.0</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./projects.html" aria-current="page">Projects</a></li>
+          <li><a href="./news.html">News</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul aria-label="Mobile navigation">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./projects.html" aria-current="page">Projects</a></li>
+        <li><a href="./news.html">News</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="projects-heading">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>Projects</span>
+      </div>
+      <h1 id="projects-heading" class="page-title">In active development.</h1>
+      <p class="lead">
+        A focused look at the project currently being built inside AUREX LABS.
+      </p>
+    </section>
+
+    <section class="glass-card project-feature-card reveal" aria-labelledby="cooking-game-heading">
+      <img class="card-sprig" src="./assets/images/pine-sprig.svg" alt="" aria-hidden="true" loading="lazy">
+
+      <div class="project-visual-stage" aria-hidden="true">
+        <img src="./assets/images/cooking-emblem.svg" alt="" width="320" height="220" loading="eager">
+        <span class="project-visual-caption">AUREX LABS Studio Project</span>
+      </div>
+
+      <div class="project-details">
+        <div class="badge-row">
+          <span class="badge badge-category">Game Development</span>
+          <span class="badge badge-status">In Development</span>
+        </div>
+
+        <h2 id="cooking-game-heading">AUREX LABS Cooking Game</h2>
+        <p>A cooking game currently in development by AUREX LABS.</p>
+
+        <div class="progress-wrap">
+          <div class="progress-header">
+            <span class="progress-label progress-label-light">Development Progress</span>
+            <span class="progress-value progress-value-light">35%</span>
+          </div>
+          <div
+            class="progress-track progress-track-light"
+            role="progressbar"
+            aria-label="AUREX LABS Cooking Game development progress: 35 percent"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="35"
+          >
+            <div class="progress-fill" data-progress="35"></div>
+          </div>
+          <div class="progress-ticks progress-ticks-light" aria-hidden="true">
+            <span>0%</span>
+            <span>25%</span>
+            <span>50%</span>
+            <span>75%</span>
+            <span>100%</span>
+          </div>
+        </div>
+
+        <div class="project-note">
+          <span>Follow progress announcements on our News page.</span>
+          <a href="./news.html" class="text-link">
+            <span>Read latest update</span>
+            <img class="icon-red" src="./assets/icons/arrow-right.svg" alt="" width="15" height="15" aria-hidden="true">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-top">
+        <a class="footer-brand" href="./index.html" aria-label="AUREX LABS Home">
+          <img src="./assets/icons/logo.svg" alt="" width="36" height="36" aria-hidden="true">
+          <span>
+            <span class="footer-brand-name">AUREX LABS</span>
+            <span class="footer-brand-sub">Christmas Website Beta v0.1.0</span>
+          </span>
+        </a>
+
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./projects.html" aria-current="page">Projects</a></li>
+          <li><a href="./news.html">News</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>&copy; 2026 AUREX LABS</span>
+          <span aria-hidden="true">&middot;</span>
+          <span class="footer-version">Christmas Website Beta v0.1.0</span>
+        </div>
+
+        <div class="footer-socials">
+          <a class="footer-social-link" href="mailto:aurexlabs77@gmail.com" aria-label="Email AUREX LABS at aurexlabs77@gmail.com">
+            <img class="icon-cream" src="./assets/icons/email.svg" alt="" width="15" height="15" aria-hidden="true">
+            <span>Email</span>
+          </a>
+          <a class="footer-social-link" href="https://www.instagram.com/aurex.labs_official/" target="_blank" rel="noopener noreferrer" aria-label="AUREX LABS on Instagram">
+            <img class="icon-cream" src="./assets/icons/instagram.svg" alt="" width="15" height="15" aria-hidden="true">
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

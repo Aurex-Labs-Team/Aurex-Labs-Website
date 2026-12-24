@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>News — AUREX LABS</title>
+  <meta name="description" content="Read the latest confirmed development update from AUREX LABS.">
+  <meta name="theme-color" content="#173D2B">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo.svg">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="./style.css">
+  <noscript>
+    <style>
+      #welcome-overlay { display: none !important; }
+      body.welcome-active { overflow: auto !important; height: auto !important; }
+      body.welcome-active .site-header,
+      body.welcome-active .hero-stagger { opacity: 1 !important; transform: none !important; }
+      .progress-fill[data-progress="35"] { width: 35% !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="festive-stage" aria-hidden="true">
+    <div class="garland-layer">
+      <img src="./assets/images/light-garland.svg" alt="" loading="eager">
+    </div>
+
+    <div class="star-cluster star-cluster-left">
+      <img src="./assets/images/stars.svg" alt="" loading="eager">
+    </div>
+    <div class="star-cluster star-cluster-right">
+      <img src="./assets/images/stars.svg" alt="" loading="eager">
+    </div>
+
+    <div class="santa-track">
+      <img id="santa-sleigh" class="santa-sleigh" src="./assets/images/santa-sleigh.svg" alt="" width="240" height="77" loading="lazy">
+    </div>
+
+    <div class="deco-tree deco-tree-left">
+      <img src="./assets/images/christmas-tree.svg" alt="" width="380" height="620" loading="eager">
+    </div>
+    <div class="deco-tree deco-tree-right">
+      <img src="./assets/images/christmas-tree.svg" alt="" width="380" height="620" loading="eager">
+    </div>
+
+    <div class="deco-elf deco-elf-left">
+      <img src="./assets/images/elf.svg" alt="" width="150" height="200" loading="lazy">
+    </div>
+    <div class="deco-elf deco-elf-right">
+      <img src="./assets/images/elf.svg" alt="" width="150" height="200" loading="lazy">
+    </div>
+
+    <div class="gift-cluster gift-cluster-left">
+      <img class="deco-gift gift-main" src="./assets/images/gift-box.svg" alt="" width="180" height="180" loading="lazy">
+      <img class="deco-gift gift-sub" src="./assets/images/gift-box-cream.svg" alt="" width="130" height="130" loading="lazy">
+    </div>
+    <div class="gift-cluster gift-cluster-right">
+      <img class="deco-gift gift-sub" src="./assets/images/gift-box-green.svg" alt="" width="140" height="150" loading="lazy">
+      <img class="deco-gift gift-main" src="./assets/images/gift-box.svg" alt="" width="180" height="180" loading="lazy">
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="nav-brand" href="./index.html" aria-label="AUREX LABS Home">
+        <img src="./assets/icons/logo.svg" alt="" width="34" height="34" aria-hidden="true">
+        <span class="nav-brand-word">
+          <span>AUREX LABS</span>
+          <span class="nav-brand-beta">Beta v0.1.0</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./news.html" aria-current="page">News</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul aria-label="Mobile navigation">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./projects.html">Projects</a></li>
+        <li><a href="./news.html" aria-current="page">News</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="news-heading">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>News</span>
+      </div>
+      <h1 id="news-heading" class="page-title">Studio updates &amp; notes.</h1>
+      <p class="lead">
+        Confirmed development updates shared directly by AUREX LABS.
+      </p>
+    </section>
+
+    <div class="news-editorial-shell">
+      <article class="glass-card glass-card-hover news-article-card reveal" aria-labelledby="article-title">
+        <img class="card-sprig" src="./assets/images/pine-sprig.svg" alt="" aria-hidden="true" loading="lazy">
+
+        <div class="news-article-meta">
+          <span class="badge badge-category">Development Update</span>
+          <span class="news-project-tag">AUREX LABS Cooking Game</span>
+        </div>
+
+        <h2 id="article-title">Cooking Game Development Update</h2>
+
+        <hr class="gold-divider" style="margin-bottom: 24px;">
+
+        <p class="news-lead">
+          The game's physics system has improved significantly.
+        </p>
+
+        <p class="news-body">
+          More development updates are coming soon.
+        </p>
+
+        <div class="news-footer-bar">
+          <span class="news-signoff">
+            <img src="./assets/icons/logo.svg" alt="" width="22" height="22" aria-hidden="true" style="border-radius: 6px;">
+            <span>AUREX LABS Studio</span>
+          </span>
+          <a href="./projects.html" class="text-link">
+            <span>View project status (35%)</span>
+            <img class="icon-red" src="./assets/icons/arrow-right.svg" alt="" width="15" height="15" aria-hidden="true">
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-top">
+        <a class="footer-brand" href="./index.html" aria-label="AUREX LABS Home">
+          <img src="./assets/icons/logo.svg" alt="" width="36" height="36" aria-hidden="true">
+          <span>
+            <span class="footer-brand-name">AUREX LABS</span>
+            <span class="footer-brand-sub">Christmas Website Beta v0.1.0</span>
+          </span>
+        </a>
+
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./projects.html">Projects</a></li>
+          <li><a href="./news.html" aria-current="page">News</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>&copy; 2026 AUREX LABS</span>
+          <span aria-hidden="true">&middot;</span>
+          <span class="footer-version">Christmas Website Beta v0.1.0</span>
+        </div>
+
+        <div class="footer-socials">
+          <a class="footer-social-link" href="mailto:aurexlabs77@gmail.com" aria-label="Email AUREX LABS at aurexlabs77@gmail.com">
+            <img class="icon-cream" src="./assets/icons/email.svg" alt="" width="15" height="15" aria-hidden="true">
+            <span>Email</span>
+          </a>
+          <a class="footer-social-link" href="https://www.instagram.com/aurex.labs_official/" target="_blank" rel="noopener noreferrer" aria-label="AUREX LABS on Instagram">
+            <img class="icon-cream" src="./assets/icons/instagram.svg" alt="" width="15" height="15" aria-hidden="true">
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

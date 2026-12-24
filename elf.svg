@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 200" fill="none">
+  <defs>
+    <linearGradient id="elfGreen" x1="40" y1="20" x2="110" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#23573E"/>
+      <stop offset="100%" stop-color="#173D2B"/>
+    </linearGradient>
+  </defs>
+  <!-- Boots -->
+  <ellipse cx="56" cy="184" rx="15" ry="7" fill="#382B25"/>
+  <ellipse cx="94" cy="184" rx="15" ry="7" fill="#382B25"/>
+  <!-- Legs -->
+  <rect x="52" y="150" width="12" height="34" rx="6" fill="#B42332"/>
+  <rect x="86" y="150" width="12" height="34" rx="6" fill="#FFF8EC"/>
+  <rect x="52" y="160" width="12" height="6" fill="#FFF8EC"/>
+  <rect x="86" y="164" width="12" height="6" fill="#B42332"/>
+  <!-- Tunic -->
+  <path d="M44 106C44 98 106 98 106 106L114 156H36L44 106Z" fill="url(#elfGreen)"/>
+  <path d="M36 156L48 144L60 158L75 144L90 158L102 144L114 156L108 162H42L36 156Z" fill="#B42332"/>
+  <!-- Belt -->
+  <rect x="40" y="128" width="70" height="10" rx="3" fill="#382B25"/>
+  <rect x="66" y="126" width="18" height="14" rx="3" stroke="#D8B66A" stroke-width="3" fill="none"/>
+  <!-- Cream collar -->
+  <path d="M46 104L58 118L75 106L92 118L104 104L92 98H58L46 104Z" fill="#FFF8EC"/>
+  <circle cx="58" cy="119" r="3" fill="#D8B66A"/>
+  <circle cx="92" cy="119" r="3" fill="#D8B66A"/>
+  <!-- Pointy ears -->
+  <path d="M46 72C36 66 30 72 34 80C38 85 45 84 48 81Z" fill="#F4D1B8"/>
+  <path d="M104 72C114 66 120 72 116 80C112 85 105 84 102 81Z" fill="#F4D1B8"/>
+  <!-- Head -->
+  <circle cx="75" cy="74" r="30" fill="#F6D5BE"/>
+  <!-- Rosy cheeks & face -->
+  <circle cx="59" cy="80" r="5" fill="#E39A8B" opacity="0.5"/>
+  <circle cx="91" cy="80" r="5" fill="#E39A8B" opacity="0.5"/>
+  <circle cx="64" cy="72" r="3.2" fill="#382B25"/>
+  <circle cx="86" cy="72" r="3.2" fill="#382B25"/>
+  <circle cx="65" cy="71" r="1" fill="#FFFFFF"/>
+  <circle cx="87" cy="71" r="1" fill="#FFFFFF"/>
+  <path d="M68 85C72 90 78 90 82 85" stroke="#861C28" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Hair fringe -->
+  <path d="M46 66C52 54 62 54 68 60C74 52 84 52 90 60C96 54 102 58 104 66C96 58 54 58 46 66Z" fill="#7C5236"/>
+  <!-- Festive hat -->
+  <path d="M43 58C45 34 72 14 106 16C116 17 122 28 118 36C112 28 94 26 84 36L107 58H43Z" fill="url(#elfGreen)"/>
+  <rect x="38" y="52" width="74" height="14" rx="7" fill="#FFF8EC"/>
+  <circle cx="118" cy="36" r="7.5" fill="#D8B66A"/>
+  <circle cx="116" cy="34" r="2.2" fill="#FFF8EC" opacity="0.7"/>
+  <!-- Hands holding small crimson gift -->
+  <rect x="58" y="138" width="34" height="28" rx="4" fill="#B42332"/>
+  <rect x="72" y="138" width="6" height="28" fill="#F2DCA5"/>
+  <rect x="58" y="149" width="34" height="5" fill="#F2DCA5"/>
+  <path d="M75 138C69 130 62 135 72 138C88 135 81 130 75 138Z" fill="#D8B66A"/>
+  <circle cx="55" cy="148" r="8" fill="#B42332"/>
+  <circle cx="95" cy="148" r="8" fill="#B42332"/>
+</svg>

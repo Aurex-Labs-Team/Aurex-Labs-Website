@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 620" fill="none">
+  <defs>
+    <linearGradient id="tDark" x1="190" y1="80" x2="190" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#23573E"/>
+      <stop offset="100%" stop-color="#0D2C1E"/>
+    </linearGradient>
+    <linearGradient id="tMid" x1="190" y1="100" x2="190" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2C6B4C"/>
+      <stop offset="100%" stop-color="#173D2B"/>
+    </linearGradient>
+    <linearGradient id="starG" x1="160" y1="22" x2="220" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8EC"/>
+      <stop offset="50%" stop-color="#F2DCA5"/>
+      <stop offset="100%" stop-color="#D8B66A"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2DCA5" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F2DCA5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trunk" x1="166" y1="510" x2="214" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B4A35"/>
+      <stop offset="100%" stop-color="#442E21"/>
+    </linearGradient>
+    <radialGradient id="bRed" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#DC4958"/>
+      <stop offset="60%" stop-color="#B42332"/>
+      <stop offset="100%" stop-color="#751420"/>
+    </radialGradient>
+    <radialGradient id="bGold" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFF6D6"/>
+      <stop offset="55%" stop-color="#D8B66A"/>
+      <stop offset="100%" stop-color="#947024"/>
+    </radialGradient>
+  </defs>
+  <!-- Trunk -->
+  <path d="M168 518H212L218 606C218 611 206 614 190 614C174 614 162 611 162 606L168 518Z" fill="url(#trunk)"/>
+  <!-- Tier 5 (bottom) -->
+  <path d="M190 342C136 410 72 478 24 522C84 544 134 550 190 546C246 550 296 544 356 522C308 478 244 410 190 342Z" fill="url(#tDark)"/>
+  <path d="M24 522C58 510 88 534 118 526C148 518 168 538 190 538C212 538 232 518 262 526C292 534 322 510 356 522C302 545 246 554 190 554C134 554 78 545 24 522Z" fill="#0D2C1E" opacity="0.5"/>
+  <!-- Tier 4 -->
+  <path d="M190 270C142 332 88 394 46 438C96 458 140 462 190 458C240 462 284 458 334 438C292 394 238 332 190 270Z" fill="url(#tMid)"/>
+  <!-- Tier 3 -->
+  <path d="M190 202C150 258 106 312 72 352C112 370 150 374 190 370C230 374 268 370 308 352C274 312 230 258 190 202Z" fill="url(#tDark)"/>
+  <!-- Tier 2 -->
+  <path d="M190 140C156 190 124 238 98 274C128 290 158 294 190 290C222 294 252 290 282 274C256 238 224 190 190 140Z" fill="url(#tMid)"/>
+  <!-- Tier 1 (top) -->
+  <path d="M190 78C166 122 142 162 124 196C146 210 168 214 190 210C212 214 234 210 256 196C238 162 214 122 190 78Z" fill="#23573E"/>
+  <!-- Subtle golden needle highlights -->
+  <path d="M190 92C176 128 162 158 146 184" stroke="#F2DCA5" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+  <path d="M190 158C210 196 232 232 256 262" stroke="#F2DCA5" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/>
+  <path d="M168 228C144 268 118 308 92 340" stroke="#F2DCA5" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+  <path d="M214 294C244 338 276 382 310 422" stroke="#F2DCA5" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sweeping garlands -->
+  <path d="M138 190C168 208 214 206 242 184" stroke="#D8B66A" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.88"/>
+  <path d="M108 266C156 294 226 292 272 256" stroke="#F2DCA5" stroke-width="3.4" stroke-linecap="round" stroke-opacity="0.86"/>
+  <path d="M84 344C144 380 238 378 298 332" stroke="#D8B66A" stroke-width="3.8" stroke-linecap="round" stroke-opacity="0.86"/>
+  <path d="M58 430C132 472 252 468 326 418" stroke="#F2DCA5" stroke-width="4" stroke-linecap="round" stroke-opacity="0.84"/>
+  <path d="M36 512C126 558 262 552 344 498" stroke="#D8B66A" stroke-width="4.2" stroke-linecap="round" stroke-opacity="0.84"/>
+  <!-- Warm glowing fairy lights -->
+  <g fill="#FFF8EC">
+    <circle cx="152" cy="196" r="4"/><circle cx="192" cy="202" r="3.6"/><circle cx="228" cy="191" r="3.8"/>
+    <circle cx="128" cy="276" r="4.2"/><circle cx="172" cy="285" r="3.6"/><circle cx="216" cy="282" r="4.2"/><circle cx="256" cy="266" r="3.8"/>
+    <circle cx="106" cy="356" r="4.4"/><circle cx="154" cy="368" r="4"/><circle cx="204" cy="368" r="4.4"/><circle cx="252" cy="356" r="4"/><circle cx="284" cy="340" r="3.6"/>
+    <circle cx="82" cy="442" r="4.5"/><circle cx="136" cy="456" r="4.2"/><circle cx="194" cy="458" r="4.6"/><circle cx="252" cy="448" r="4.2"/><circle cx="304" cy="428" r="4.2"/>
+    <circle cx="62" cy="522" r="4.6"/><circle cx="120" cy="538" r="4.2"/><circle cx="182" cy="542" r="4.6"/><circle cx="244" cy="534" r="4.2"/><circle cx="316" cy="512" r="4.4"/>
+  </g>
+  <!-- Ornaments -->
+  <circle cx="164" cy="164" r="8" fill="url(#bRed)"/>
+  <circle cx="214" cy="176" r="7.5" fill="url(#bGold)"/>
+  <circle cx="144" cy="242" r="10.5" fill="url(#bGold)"/>
+  <circle cx="232" cy="244" r="10" fill="url(#bRed)"/>
+  <circle cx="194" cy="252" r="9" fill="#FFF8EC"/>
+  <circle cx="122" cy="322" r="11.5" fill="url(#bRed)"/>
+  <circle cx="182" cy="332" r="12" fill="url(#bGold)"/>
+  <circle cx="254" cy="316" r="11" fill="url(#bRed)"/>
+  <circle cx="96" cy="406" r="12.5" fill="url(#bGold)"/>
+  <circle cx="158" cy="414" r="13" fill="url(#bRed)"/>
+  <circle cx="222" cy="408" r="12" fill="#FFF8EC"/>
+  <circle cx="282" cy="398" r="12.5" fill="url(#bGold)"/>
+  <circle cx="88" cy="488" r="13.5" fill="url(#bRed)"/>
+  <circle cx="154" cy="496" r="13" fill="url(#bGold)"/>
+  <circle cx="218" cy="492" r="14" fill="url(#bRed)"/>
+  <circle cx="286" cy="478" r="13.5" fill="#FFF8EC"/>
+  <circle cx="316" cy="492" r="10.5" fill="url(#bGold)"/>
+  <!-- Star Topper -->
+  <circle cx="190" cy="60" r="52" fill="url(#halo)"/>
+  <path d="M190 16L199 44L228 44L204 61L213 89L190 72L167 89L176 61L152 44L181 44L190 16Z" fill="url(#starG)"/>
+  <path d="M190 29L195 49L214 52L195 57L190 76L185 57L166 52L185 49L190 29Z" fill="#FFFDF5" opacity="0.85"/>
+</svg>
